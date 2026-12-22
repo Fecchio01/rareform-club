@@ -25,6 +25,7 @@ A captura de tela serve como referência do perfil e do conteúdo atual. Ela nã
 - `ideias/` — ideias ainda sem roteiro.
 - `roteiros/` — roteiros e conteúdos em produção.
 - `publicados/` — um registro por conteúdo publicado; incluir data, link e resultados quando disponíveis.
+- `experimentos/` — planos de teste e comparação entre formatos.
 - `templates/registro-de-conteudo.md` — modelo para manter os registros consistentes.
 
 Use o repositório para guardar ideias, textos, roteiros, links e dados de publicação. A vitrine e os produtos prioritários do TikTok Shop serão adicionados quando forem escolhidos.
