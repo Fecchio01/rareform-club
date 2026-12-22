@@ -16,7 +16,7 @@ Durante 30 dias, testar diariamente os três formatos com a mesma peça. Ao fina
 
 1. **Modelo de IA usando a peça** — usar um modelo de IA vestindo a peça.
 2. **Fotos e transições** — reunir várias fotos de pessoas usando a mesma peça, adicionar música e transições.
-3. **Vídeo de IA da peça** — criar um vídeo de IA mostrando a peça.
+3. **Unboxing com IA** — usar o Google Flow para mostrar mãos com luvas pretas abrindo a caixa, retirando a peça e exibindo seus detalhes em close. Abrir o zíper somente se a peça for um casaco com zíper.
 
 ## Registro dos resultados
 
