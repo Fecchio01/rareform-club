@@ -17,7 +17,7 @@ Materiais para reutilizar em novos vídeos. Cada pasta separa referências envia
 - [Calça baggy de moletom cinza](10-calca-baggy-moletom-cinza/README.md) — 13 fotos originais, 1 referência enviada, 0 visuais gerados por IA, 7 fotos editadas; vídeos: calca baggy cinza - 2026-12-26.mp4, calça bag 2 - 2026-12-26.mp4.
 - [Camisa polo com zíper](11-camisa-polo-zip/README.md) — 1 foto original, 1 referência enviada, 0 visuais gerados por IA, 0 fotos editadas; vídeos: camisa polo ziper.mp4.
 - [Óculos streetwear](12-oculos-streetwear/README.md) — 0 fotos originais, 2 referências enviadas, 3 visuais gerados por IA, 0 fotos editadas; vídeos: oculos streetwear.mp4.
-- [Jaqueta de couro — Damon Salvatore](13-jaqueta-couro-damon-salvatore/README.md) — 7 fotos originais, 1 referência enviada, 0 visuais gerados por IA, 7 fotos editadas; vídeos: Jaqueta Damon Salvatore - 2026-12-27.mp4, Jaqueta Damon Salvatore - qualidade - 2026-12-27.mp4.
+- [Jaqueta de couro — Damon Salvatore](13-jaqueta-couro-damon-salvatore/README.md) — 7 fotos originais, 1 referência enviada, 1 foto restaurada por IA, 7 fotos editadas; vídeos: Jaqueta Damon Salvatore - 2026-12-27.mp4, Jaqueta Damon Salvatore - qualidade - 2026-12-27.mp4, Jaqueta Damon Salvatore - restauração IA - 2026-12-27.mp4.
 - [A classificar](99-a-classificar/README.md) — 0 fotos originais, 0 referências enviadas, 0 visuais gerados por IA, 0 fotos editadas, 2 referências visuais adicionais.
 
 ## Observações
