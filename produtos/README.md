@@ -10,15 +10,18 @@ Materiais para reutilizar em novos vídeos. Cada pasta separa referências envia
 - [Kit social branco / Ano Novo](03-kit-social-branco-ano-novo/README.md) — 12 fotos originais, 3 referências enviadas, 1 visual gerado por IA, 23 fotos editadas; vídeos: camisa de ano novo 2026-12-23.mp4, kit ano novo 2026-12-23.mp4, Rareform_Club_Kit_Camisa_Branca_2026-12-23.mp4.
 - [Camisa canelada](04-camisa-canelada/README.md) — 24 fotos originais, 0 referências enviadas, 0 visuais gerados por IA, 23 fotos editadas, 1 artefato sem foto utilizável; vídeos: camisa canelada vídeo 1 2026-12-23.mp4, camisa canelada vídeo 2 2026-12-23.mp4, camisa canelada vídeo 3 2026-12-23.mp4, Camisa canelada branca 2026-12-23.mp4, Rareform_Club_Camiseta_Canelada_2026-12-23.mp4.
 - [Camisa compressão Homem-Aranha](05-camisa-compressao-spider-man/README.md) — 8 fotos originais, 2 referências enviadas, 0 visuais gerados por IA, 10 fotos editadas; vídeos: Camisa compressão homem aranha 2026-12-24.mp4.
-- [Regata canelada Central Cee](06-regata-canelada-central-cee/README.md) — 8 fotos originais, 0 referências enviadas, 0 visuais gerados por IA, 8 fotos editadas; vídeos: Vídeo regata canelada Central Cee 2026-12-24.mp4.
+- [Regata canelada Central Cee](06-regata-canelada-central-cee/README.md) — 12 fotos originais, 0 referências enviadas, 0 visuais gerados por IA, 12 fotos editadas; vídeos: Vídeo regata canelada Central Cee 2026-12-24.mp4, Regata canelada Central Cee vídeo 2 - 2026-12-26.mp4, Regata canelada Central Cee vídeo 2 corrigido - 2026-12-27.mp4.
 - [Bermuda de moletom cinza](07-bermuda-moletom-cinza/README.md) — 13 fotos originais, 2 referências enviadas, 0 visuais gerados por IA, 15 fotos editadas; vídeos: Vídeo bermuda cinza 2026-12-24.mp4, Vídeo bermuda cinza 2 - 2026-12-26.mp4.
 - [Bermuda de moletom preta](08-bermuda-moletom-preta/README.md) — 4 fotos originais, 2 referências enviadas, 0 visuais gerados por IA, 7 fotos editadas; vídeos: Vídeo bermuda preta 2026-12-24.mp4.
 - [Regata Vice City / Jason](09-regata-vice-city-jason/README.md) — 8 fotos originais, 3 referências enviadas, 1 visual gerado por IA, 12 fotos editadas; vídeos: jason vice city 8 fotos 0.3s 2026-12-26.mp4.
 - [Calça baggy de moletom cinza](10-calca-baggy-moletom-cinza/README.md) — 13 fotos originais, 1 referência enviada, 0 visuais gerados por IA, 7 fotos editadas; vídeos: calca baggy cinza - 2026-12-26.mp4, calça bag 2 - 2026-12-26.mp4.
 - [Camisa polo com zíper](11-camisa-polo-zip/README.md) — 1 foto original, 1 referência enviada, 0 visuais gerados por IA, 0 fotos editadas; vídeos: camisa polo ziper.mp4.
 - [Óculos streetwear](12-oculos-streetwear/README.md) — 0 fotos originais, 2 referências enviadas, 3 visuais gerados por IA, 0 fotos editadas; vídeos: oculos streetwear.mp4.
+- [Jaqueta de couro — Damon Salvatore](13-jaqueta-couro-damon-salvatore/README.md) — 7 fotos originais, 1 referência enviada, 0 visuais gerados por IA, 7 fotos editadas; vídeos: Jaqueta Damon Salvatore - 2026-12-27.mp4.
 - [A classificar](99-a-classificar/README.md) — 0 fotos originais, 0 referências enviadas, 0 visuais gerados por IA, 0 fotos editadas, 2 referências visuais adicionais.
 
 ## Observações
 
-As imagens originais foram copiadas sem alteração. Capturas usadas apenas para mostrar erros de edição não foram incluídas. Os MP4 continuam na pasta Rareform Club; não foram movidos nem duplicados.
+As imagens originais foram copiadas sem alteração. Capturas usadas apenas para mostrar erros de edição não foram incluídas. Os MP4 são organizados junto ao respectivo produto quando há uma cópia de trabalho; originais e versões anteriores permanecem preservados.
+
+

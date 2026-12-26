@@ -1,0 +1,12 @@
+Lote video-01; ordem final (9 trechos, sete imagens distintas):
+1. editada-004-b165fc09.png
+2. editada-001-67086ace.png
+3. editada-006-6a72b249.png
+4. editada-003-2597cee7.png
+5. editada-007-11c89394.png
+6. editada-002-0c316f01.png
+7. editada-005-9107264e.png
+8. editada-004-b165fc09.png (repetida, espaçada)
+9. editada-001-67086ace.png (repetida, espaçada)
+
+Cada trecho tem 0,3 s de exibição limpa; dissolve de 0,5 s sobreposto. O zoom centralizado usa uma rampa determinística em base 4x yuv444p, sem deslocamento ou rastreamento de rosto.
