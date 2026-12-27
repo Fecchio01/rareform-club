@@ -45,11 +45,10 @@ Show the light heather-gray fleece sweat shorts lying naturally on a soft, neutr
 Show only tattooed male forearms and hands with realistic black gloves and subtle wrist accessories. The presenter may gently touch the outside of the waistband or smooth one side once, without pulling the fabric or covering details.
 
 Use a calm, deliberate camera path:
-0.0–1.5 seconds: steady overhead full view of the shorts.
-1.5–3.5 seconds: slow push-in toward the elastic waistband, drawstrings, and pocket openings.
-3.5–5.0 seconds: one slow diagonal glide down a leg to show the fleece texture, seam, and hem.
-5.0–6.0 seconds: the gloved hand gently smooths the outside of one leg once, without tugging.
-6.0–7.0 seconds: slow pullback to the full overhead view.
+0.0–1.2 seconds: steady overhead full view of the shorts.
+1.2–3.8 seconds: one slow, continuous move closer to the waistband, drawstrings, and pocket openings.
+3.8–5.5 seconds: gradual diagonal camera glide down one leg; the gloved hand smooths the outside once, without tugging.
+5.5–7.0 seconds: one slow, controlled move back to the full overhead view.
 
 Keep the camera movement smooth and stable. No oscillating from side to side, no repeated back-and-forth motion, no fast zooming, and no abrupt cuts. Keep the product fully recognizable and in focus. Maintain vertical 9:16 framing for the whole video. No box, extra props, captions, text overlays, voiceover, or music.
 ```
