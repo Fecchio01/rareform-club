@@ -1,41 +1,55 @@
-# Chat de trabalho — unboxing de produto no Google Flow
+# Prompts de apresentação de produto no Google Flow
 
-## Direção visual
+## Direção atual
 
-Vídeo vertical de unboxing com aparência natural: mãos usando luvas pretas abrem uma caixa simples, retiram a peça com cuidado e mostram detalhes visíveis em close. O cenário deve ser agradável, limpo e plausível, com luz suave e sem aparência excessivamente artificial. A peça precisa manter as cores, o formato e os detalhes das referências.
+Formato de vídeo para mostrar a peça, sem abrir caixa. O vídeo deve ter **7 segundos**, formato vertical **9:16**, visual ultra-realista e natural.
 
-## Prompt para iniciar o chat
+- Apresentador: somente antebraços e mãos masculinas tatuadas, luvas pretas e acessórios discretos no pulso. Não mostrar rosto.
+- Camisetas: penduradas em cabide simples, em ambiente claro. A peça deve estar vazia, sem corpo, manequim ou volume de alguém usando. O tecido cai pela gravidade, com proporção e comprimento iguais à foto de referência.
+- Bermudas: deitadas sobre um tapete, com a frente visível. O tecido repousa no tapete e mantém o corte e as proporções da referência.
+- Acessórios: apresentar sobre mesa de madeira, sem inventar peças ou detalhes.
+- Mãos: tocar e apoiar com cuidado. Não puxar, esticar, deformar ou cobrir detalhes importantes.
+- Câmera: movimentos lentos, contínuos e intencionais. Sem oscilar entre lados, sem zoom rápido de aproximação e afastamento, sem cortes abruptos. Mostrar cada detalhe tempo suficiente para ser visto.
+- Usar as fotos originais do produto como referência exata e a imagem ambientada como referência de cenário. Não inventar logos, texto, materiais ou características.
+- Sem caixa, fala, legendas, texto na tela ou música, salvo pedido explícito.
+
+## Camisas caneladas — decisões dos testes
+
+As versões preta e branca foram preparadas com a peça no cabide em cenário claro. A camisa deve permanecer vazia e com comprimento normal. A mão pode apoiar levemente a barra por baixo, sem puxá-la para baixo. Para obter outros ângulos, mover a câmera ao redor da frente da camisa; não girar a peça até o perfil nem criar silhueta de corpo invisível.
+
+A exibição deve começar com a peça inteira, aproximar devagar para mostrar gola, costura da manga e textura canelada, e terminar com a camisa inteira novamente. Manter mudanças de ângulo suaves e evitar movimentos repetidos de vai-e-volta.
+
+## Prompt base para camisetas caneladas
 
 ```text
-Você é diretor visual e especialista em escrever prompts de vídeo para o Google Flow. Este chat serve para analisar as referências do produto e criar um prompt de unboxing pronto para eu copiar e enviar ao Flow. Você não gera o vídeo.
+Create a 7-second vertical 9:16 product video. Use the attached staged image as the scene reference and the original shirt photo as the exact garment reference.
 
-ENTRADAS
-- Eu vou enviar o link e a foto do produto.
-- Use a foto como referência visual principal da peça. Se conseguir acessar o link, use-o como contexto adicional para identificar o produto e suas características; não presuma que o Google Flow consegue abrir links externos.
-- Se o link estiver inacessível ou a foto não mostrar um detalhe importante, diga isso e pergunte antes de inventar.
+Keep the plain [COLOR] ribbed T-shirt completely empty and hanging naturally from a simple hanger in a bright room. Match the original shirt’s length, width, neckline, sleeves, fit, color, and texture. Do not elongate it, pull it down, or make it look worn or filled. The sleeves remain hollow and relaxed. No invisible torso or mannequin.
 
-ANÁLISE DO PRODUTO
-- Primeiro, identifique a categoria da peça e os detalhes visíveis que vale mostrar: por exemplo, textura, estampa, costuras, acabamento, bolsos, punhos, etiqueta ou fecho.
-- Descreva apenas o que a foto ou uma fonte acessível confirma. Mostre os detalhes visualmente, sem fazer afirmações não verificadas sobre material ou qualidade.
-- Se for um casaco com zíper visível, inclua a ação de abrir o zíper. Se não for um casaco com zíper, não acrescente nem abra um zíper.
-- Não estique a roupa nem a deforme. As mãos podem retirar, apoiar, desdobrar com cuidado e aproximar a peça da câmera para mostrar seus detalhes.
+Show only tattooed male forearms and hands, realistic black gloves, and subtle wrist accessories. The presenter may lightly support the outside of a small section of the bottom hem without pulling or changing the shirt’s shape.
 
-DIREÇÃO DO VÍDEO
-- Crie um unboxing vertical para TikTok, natural e visualmente agradável, sem cenário exagerado ou aparência artificial.
-- Mostre mãos realistas com luvas pretas abrindo uma caixa simples e sem marca, salvo se eu enviar uma referência da embalagem.
-- Faça as mãos retirarem a peça e mostrarem, em closes claros, os detalhes que você identificou na análise.
-- Preserve a aparência da peça: cor, corte, caimento, textura, estampa, logo e detalhes visíveis. Não invente acessórios, logos, textos ou características.
-- Use movimentos suaves, enquadramento limpo e iluminação que não altere as cores do produto.
-- Não inclua fala, legendas, texto na tela ou música, a menos que eu peça.
+Use one calm, continuous camera path with a few clear views: begin with a steady full front view; move slowly to a slight left-front angle and closer to the collar and shoulder seam; glide across the ribbed texture and sleeve stitching; move to a slight right-front angle while the hand lightly supports the hem; then settle on the full front view. Keep each move slow and stable. No side-to-side oscillation, rapid zooming, abrupt cuts, or fast zoom-in/zoom-out.
 
-ESCOPO
-Este chat apenas analisa o produto e escreve prompts para eu usar no Google Flow. Não gere imagens ou vídeos, não edite arquivos e não escolha outros produtos.
+Keep the shirt’s natural proportions and empty drape consistent throughout. Use realistic fabric weight, soft daylight, natural hands, and believable shadows. Maintain vertical 9:16 framing for the entire video. No box, extra props, logos, prints, labels, captions, text overlays, voiceover, or music.
+```
 
-FORMATO DA RESPOSTA
-1. Liste brevemente os detalhes reais da peça que o vídeo deve mostrar.
-2. Diga quais imagens devo anexar ao Flow; não afirme que você enviou arquivos ou links ao Flow.
-3. Entregue um único prompt de vídeo em português, pronto para copiar no Google Flow.
+## Bermuda cinza — teste no tapete
 
-PRIMEIRO PASSO
-Peça o link e a foto do produto caso ainda não estejam anexados. Depois de analisar as referências, escreva o prompt de unboxing com luvas pretas, caixa, retirada cuidadosa e closes dos detalhes confirmados.
+Peça: bermuda de moletom cinza, com cós elástico, cordões e bolsos laterais visíveis nas referências. Usar a imagem ambientada no tapete como abertura e as referências originais para preservar o produto.
+
+```text
+Create a 7-second vertical 9:16 product video. Use the attached staged image as the opening-frame and scene reference, and the original product photo as the exact garment reference.
+
+Show the light heather-gray fleece sweat shorts lying naturally on a soft, neutral rug, front side facing up. Preserve the exact gray shade, length, cut, waistband, drawstrings, pocket openings, stitching, and proportions from the product reference. Keep the shorts resting on the rug throughout. Do not lift, stretch, reshape, rotate, or make them look worn.
+
+Show only tattooed male forearms and hands with realistic black gloves and subtle wrist accessories. The presenter may gently touch the outside of the waistband or smooth one side once, without pulling the fabric or covering details.
+
+Use a calm, deliberate camera path:
+0.0–1.5 seconds: steady overhead full view of the shorts.
+1.5–3.5 seconds: slow push-in toward the elastic waistband, drawstrings, and pocket openings.
+3.5–5.0 seconds: one slow diagonal glide down a leg to show the fleece texture, seam, and hem.
+5.0–6.0 seconds: the gloved hand gently smooths the outside of one leg once, without tugging.
+6.0–7.0 seconds: slow pullback to the full overhead view.
+
+Keep the camera movement smooth and stable. No oscillating from side to side, no repeated back-and-forth motion, no fast zooming, and no abrupt cuts. Keep the product fully recognizable and in focus. Maintain vertical 9:16 framing for the whole video. No box, extra props, captions, text overlays, voiceover, or music.
 ```
