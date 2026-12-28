@@ -122,29 +122,32 @@ Show only the same pair of tattooed male forearms and black-gloved hands at the 
 Keep packaging and branding faithful to the supplied reference. Do not create readable brand text unless it is clearly visible in the reference. No captions, on-screen text, graphics, extra props, or invented product claims. Natural perspective, realistic scale and materials, crisp focus on the sunglasses, vertical 9:16 composition.
 ```
 
-### Prompt do vídeo — óculos masculino preto, Veo 3.1 Lite
+### Prompt do vídeo — óculos masculino preto, revisão de abertura e macro
+
+O teste mostrou que levantar o produto e abrir as hastes na mesma ação faz a abertura parecer espontânea. Manter os óculos apoiados na mesa durante a abertura. O close deve vir de um corte para um enquadramento macro próprio, com o produto parado e sem mãos no quadro; não aproximar o óculos da câmera.
 
 ```text
-Create a 7-second vertical 9:16 photorealistic first-person POV product video. Use the supplied generated image as the exact opening frame and scene reference. Use the original product photo and champion-video frame as the exact sunglasses reference.
+Create a 7-second vertical 9:16 photorealistic POV product video. Use the supplied generated image as the exact first frame. Use the original product photo and champion-video frame as the exact product references.
 
-Keep the same black sunglasses throughout: broad angular rectangular wayfarer-style frame, thick black rims, dark lenses, black temples, and the small rectangular gold accent near the hinge. Preserve the exact shape, proportions, finish, lens color, hinge, and gold detail. Keep the black hard case and black cleaning cloth with the same visible branding on the light-oak table. Do not invent product features or alter the glasses.
+The product is the same black sunglasses with a broad angular rectangular frame, thick black rims, dark lenses, black temples, and small rectangular gold details beside the hinges. Keep the exact shape, proportions, color, finish, lenses, and hinge details. The sunglasses begin fully folded and resting on the light-oak table. Keep the black hard case and cleaning cloth in their original positions.
 
-Show the same two tattooed male forearms and two hands wearing matching black gloves and the same subtle wrist accessories throughout. The left hand steadies the glasses by the bridge or outer frame. The right hand opens the temples once, then helps lift the glasses. Keep both hands anatomically natural and connected to the same forearms. No bare hand, third hand, extra arm, duplicate hand, extra fingers, changing gloves, or hands appearing from nowhere.
+Opening action — keep the glasses resting on the table:
+0.0–0.8 seconds: Hold a steady overhead three-quarter view of the fully folded sunglasses. Both temples are visibly folded against the front frame.
+0.8–2.8 seconds: Two black-gloved hands enter clearly. Each hand pinches the end of one folded temple. Keep the front frame resting on the table. Slowly rotate both temples outward around their visible hinges until both are fully open. Show the hands physically performing this hinge movement from start to finish. The frame does not lift, jump, or change shape.
+2.8–3.6 seconds: Hold the fully opened sunglasses still on the table for a clear view. Release the temples, then move both hands out of frame. Do not lift the glasses.
 
-0.0–1.0 seconds: Hold a steady overhead three-quarter view of the folded sunglasses on the table, with the case and cloth visible beside them. Keep the full product in frame.
-1.0–2.2 seconds: The left hand steadies the front frame while the right hand unfolds the temples once, slowly and carefully. Keep the glasses close to the tabletop. Do not bend or stretch the frame.
-2.2–3.5 seconds: Lift the open sunglasses smoothly and hold them at a natural viewing distance, front-facing. The camera stays steady. Let the full frame remain visible.
-3.5–4.5 seconds: Rotate the glasses slightly by hand to a front three-quarter angle, revealing the side profile and the gold hinge accent. Make one controlled turn and stop.
-4.5–5.8 seconds: Bring the glasses physically closer to the lens in one smooth movement until the frame and hinge fill most of the image. This is a real close-up made by moving the product closer, not a camera zoom. Keep the glasses sharp and do not cover the lenses or gold accent. The hands move mostly outside the frame naturally, with only the fingertips at the far edges if needed to support the temples.
-5.8–7.0 seconds: Hold the close-up steady from the new angle. Make only a tiny natural adjustment to catch the frame finish and gold hinge in the light. Do not pull the glasses away again.
+Close-up sequence — no hands in frame:
+3.6 seconds: Make one clean match cut to a dedicated close-up angle of the same fully opened sunglasses, still resting in the same place on the table.
+3.6–5.2 seconds: Hold a tight front three-quarter macro composition. The sunglasses fill most of the frame. Clearly show the lens edge, thick frame finish, and bridge. The glasses and table stay still; no hands are visible.
+5.2–7.0 seconds: Make one clean cut to a tight side macro angle on the hinge and gold accent. Keep the glasses still and the detail sharp. Hold this second close-up long enough to inspect the hinge and temple.
 
-Keep the room bright with soft daylight and realistic shadows. Use one continuous, calm presentation with natural hand speed and believable contact. No rapid camera zoom, no zooming in and out, no side-to-side swaying, no abrupt cuts, no repeated opening or turning, and no sudden change in product scale. Keep the glasses’ shape, color, and details consistent in every frame. No new objects, captions, graphics, or invented brand text.
+Keep the same room, table, light direction, product, and frame details through both close-up angles. Use natural soft daylight and realistic shadows. The close-ups are distinct macro camera framings, not the product being moved toward the lens and not a digital zoom. No extra hands, extra fingers, duplicated arms, self-opening temples, product movement during the close-ups, camera push-in, zooming in and out, side-to-side swaying, sudden product changes, added objects, captions, or invented branding.
 ```
 
 ### Direção para o vídeo futuro
 
 - A imagem acima serve como primeiro quadro e referência de identidade; a foto oficial serve para confirmar os detalhes do produto.
-- O close pedido é óptico, criado ao trazer o óculos fisicamente mais perto da lente, e não por zoom digital da câmera.
+- O close deve ser um plano macro separado por corte limpo, com o produto parado na mesa e sem mãos no quadro. Não trazer os óculos até a lente nem usar zoom digital.
 - Variar a apresentação com uma vista geral sobre a mesa, um ângulo frontal/diagonal do produto na mão e um close estável da armação e da dobradiça dourada. Manter a câmera quase fixa no close.
 - A mão que não segura o óculos estabiliza o estojo ou permanece fora do enquadramento; não deve aparecer uma terceira mão. A mesma mão segura a armação com cuidado pelas hastes, sem cobrir as lentes nem a dobradiça.
 - Usar movimentos diferentes uma vez cada: levantar o produto, girar suavemente para revelar o lado, trazer o óculos perto da lente para o close e segurar firme. Não repetir aproximação e afastamento.
