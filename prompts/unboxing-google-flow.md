@@ -13,6 +13,8 @@ Este arquivo cobre somente vídeos POV, unboxing e apresentação direta de prod
 - Evitar que mãos, caixa, produto ou sombra cubram o principal detalhe por tempo demais. Manter anatomia, escala, contato e sombras coerentes com a luz.
 - Variar os ângulos com uma trajetória contínua e suave: visão geral, leve ângulo diagonal e close de detalhe. A câmera aproxima uma vez de forma lenta e permanece no close tempo suficiente para mostrar o detalhe. Evitar zoom de vai e volta, oscilação lateral, cortes bruscos e movimentos rápidos.
 - Para vídeo POV de unboxing, a sequência deve ser fisicamente possível: caixa fechada; uma mão estabiliza; a outra abre; pausa curta; produto é retirado ou revelado; detalhe é mostrado. Não pular etapas nem fazer o produto aparecer antes de a embalagem ser aberta.
+- Para image-to-video, tratar a imagem de entrada como o primeiro quadro: nela ficam produto, cena, mãos, pose inicial e estilo. O prompt de vídeo deve focar no movimento e complementar a imagem, sem repetir uma descrição extensa do que já está visível.
+- Manter uma ação principal por geração quando a identidade do objeto depende de peças articuladas ou de uma pegada precisa. Validar a abertura primeiro; testar levantamento, rotação e close em outra geração se eles causarem deriva visual.
 - Cada trecho do prompt deve descrever uma ação visual simples e observável. Não empilhar ações simultâneas ou movimentos contraditórios.
 - O som de fundo será adicionado no TikTok depois da geração. Não inserir instruções de música, trilha, fala ou áudio no prompt do Flow; isso evita acionar a geração de áudio do Veo quando o objetivo é somente imagem.
 - O Flow pode falhar mesmo com prompt válido. Se falhar, manter a imagem de referência e reduzir primeiro a quantidade de ações simultâneas, preservando a sequência principal. Não remover a descrição física do produto nem os controles de continuidade.
@@ -122,24 +124,16 @@ Show exactly two tattooed male forearms with fitted black gloves and the same su
 This is a static starting pose, not an action frame. Keep all parts separated and readable: one temple open, one temple folded, right fingers on the folded temple tip, left fingers stabilizing the bridge area. Natural documentary phone photography, believable scale, accurate contact shadows, crisp focus. No text, captions, graphics, extra props, or invented branding.
 ```
 
-### Prompt do vídeo — óculos masculino preto, abertura natural de uma haste
+### Prompt do vídeo — óculos masculino preto, teste de abertura controlada
 
-O vídeo enviado na última tentativa mostra a falha que esta versão corrige: as mãos seguraram os cantos da armação, a haste mudou de posição entre quadros e o close deformou a proporção das lentes. A pose precisa vir já resolvida no quadro inicial. Não reutilizar a imagem anterior se ela não mostrar claramente a mão direita na ponta da haste dobrada e a mão esquerda estabilizando a ponte.
+A análise do vídeo mais recente aponta duas causas prováveis, com evidência visual: (1) a pose inicial não mostra a mão já na ponta da haste dobrada; o vídeo começa com as mãos pegando a frente da armação; (2) o prompt pede várias mudanças sucessivas — abrir a haste, levantar, girar e aproximar — e o modelo altera a geometria durante essas transições. Isso é uma hipótese sobre a causa, não garantia de que todo artefato venha do prompt.
+
+Para image-to-video, manter a descrição do produto, cenário, mãos e iluminação na imagem de abertura. O texto de vídeo deve complementar essa imagem e focar no movimento. Não mandar um texto longo repetindo o que já está visível. O quadro inicial deve mostrar com clareza a pegada correta e o estado das duas hastes. Se a imagem não mostra isso, gerar outra imagem antes do vídeo.
+
+A prioridade deste teste é abrir a haste sem deformação. Por isso, esta versão não levanta nem gira os óculos depois da abertura; combina duas ações só: uma abertura simples e uma pausa estável. O close com aproximação física dos óculos deve ser testado separadamente, depois de validar a abertura.
 
 ```text
-Create an 8-second vertical 9:16 photorealistic first-person POV product video. Use the supplied staged image as the exact first frame. Keep the same sunglasses, tabletop, case, cloth, daylight, hands, gloves, tattoos, and wrist accessories.
-
-The sunglasses start flat on the table. The left hand holds the front frame beside the bridge. The right thumb and index finger hold the tip of the one folded temple. One temple is already open and stays flat on the table.
-
-0.0–1.0 seconds: Hold the opening pose still. The left hand stays at the bridge and the right fingers stay on the folded temple tip.
-1.0–3.2 seconds: The right fingers slowly rotate only that folded temple outward around its visible hinge until it lies open. The left hand keeps the front frame flat. Show the temple moving continuously from folded to open. Do not lift, twist, bend, or slide the front frame.
-3.2–3.8 seconds: Pause. Both temples are open and remain still. Keep both hands in contact.
-3.8–4.8 seconds: Both hands gently lift the glasses by the outer edges of the front frame. Keep the temples open and fixed. No further hinge movement.
-4.8–5.8 seconds: Hold the glasses front-facing, then make one small, slow wrist turn to a three-quarter view that reveals the side and gold hinge. Keep the full frame visible.
-5.8–6.8 seconds: Move the glasses toward the camera once, slowly, with both hands supporting the frame. This is a physical product move, not a camera zoom. Keep the entire frame inside the image and preserve its proportions.
-6.8–8.0 seconds: Hold the close view steady. Do not rotate, open, close, or reposition any temple.
-
-One continuous shot, stable overhead POV, natural hand speed, soft daylight, realistic shadows. The glasses move only when carried by the hands. Keep the same two hands attached to the same arms throughout. Preserve the exact frame and lens proportions in every frame. No extra fingers, no duplicated hands, no autonomous hinge movement, no repeated opening, no sudden motion, no camera zoom, no push-pull, no cuts, and no new objects.
+Use the supplied image as the exact first frame. In one continuous overhead POV shot, keep the front frame flat and stationary on the table. The left gloved hand stabilizes the bridge. The right thumb and index finger, already holding the tip of the folded temple, slowly swing that temple outward at its hinge until it lies open beside the other temple. Keep the fingers in contact throughout the movement. Pause with both temples open. Preserve the glasses’ shape and the hands’ positions. Nothing else moves; the camera stays fixed.
 ```
 
 ### Direção para o vídeo futuro
