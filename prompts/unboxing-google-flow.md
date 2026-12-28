@@ -122,6 +122,25 @@ Show only the same pair of tattooed male forearms and black-gloved hands at the 
 Keep packaging and branding faithful to the supplied reference. Do not create readable brand text unless it is clearly visible in the reference. No captions, on-screen text, graphics, extra props, or invented product claims. Natural perspective, realistic scale and materials, crisp focus on the sunglasses, vertical 9:16 composition.
 ```
 
+### Prompt do vídeo — óculos masculino preto, Veo 3.1 Lite
+
+```text
+Create a 7-second vertical 9:16 photorealistic first-person POV product video. Use the supplied generated image as the exact opening frame and scene reference. Use the original product photo and champion-video frame as the exact sunglasses reference.
+
+Keep the same black sunglasses throughout: broad angular rectangular wayfarer-style frame, thick black rims, dark lenses, black temples, and the small rectangular gold accent near the hinge. Preserve the exact shape, proportions, finish, lens color, hinge, and gold detail. Keep the black hard case and black cleaning cloth with the same visible branding on the light-oak table. Do not invent product features or alter the glasses.
+
+Show the same two tattooed male forearms and two hands wearing matching black gloves and the same subtle wrist accessories throughout. The left hand steadies the glasses by the bridge or outer frame. The right hand opens the temples once, then helps lift the glasses. Keep both hands anatomically natural and connected to the same forearms. No bare hand, third hand, extra arm, duplicate hand, extra fingers, changing gloves, or hands appearing from nowhere.
+
+0.0–1.0 seconds: Hold a steady overhead three-quarter view of the folded sunglasses on the table, with the case and cloth visible beside them. Keep the full product in frame.
+1.0–2.2 seconds: The left hand steadies the front frame while the right hand unfolds the temples once, slowly and carefully. Keep the glasses close to the tabletop. Do not bend or stretch the frame.
+2.2–3.5 seconds: Lift the open sunglasses smoothly and hold them at a natural viewing distance, front-facing. The camera stays steady. Let the full frame remain visible.
+3.5–4.5 seconds: Rotate the glasses slightly by hand to a front three-quarter angle, revealing the side profile and the gold hinge accent. Make one controlled turn and stop.
+4.5–5.8 seconds: Bring the glasses physically closer to the lens in one smooth movement until the frame and hinge fill most of the image. This is a real close-up made by moving the product closer, not a camera zoom. Keep the glasses sharp and do not cover the lenses or gold accent. The hands move mostly outside the frame naturally, with only the fingertips at the far edges if needed to support the temples.
+5.8–7.0 seconds: Hold the close-up steady from the new angle. Make only a tiny natural adjustment to catch the frame finish and gold hinge in the light. Do not pull the glasses away again.
+
+Keep the room bright with soft daylight and realistic shadows. Use one continuous, calm presentation with natural hand speed and believable contact. No rapid camera zoom, no zooming in and out, no side-to-side swaying, no abrupt cuts, no repeated opening or turning, and no sudden change in product scale. Keep the glasses’ shape, color, and details consistent in every frame. No new objects, captions, graphics, or invented brand text.
+```
+
 ### Direção para o vídeo futuro
 
 - A imagem acima serve como primeiro quadro e referência de identidade; a foto oficial serve para confirmar os detalhes do produto.
