@@ -148,3 +148,22 @@ Keep the room bright with soft daylight and realistic shadows. Use one continuou
 - Variar a apresentação com uma vista geral sobre a mesa, um ângulo frontal/diagonal do produto na mão e um close estável da armação e da dobradiça dourada. Manter a câmera quase fixa no close.
 - A mão que não segura o óculos estabiliza o estojo ou permanece fora do enquadramento; não deve aparecer uma terceira mão. A mesma mão segura a armação com cuidado pelas hastes, sem cobrir as lentes nem a dobradiça.
 - Usar movimentos diferentes uma vez cada: levantar o produto, girar suavemente para revelar o lado, trazer o óculos perto da lente para o close e segurar firme. Não repetir aproximação e afastamento.
+
+
+### Versão de repetição após “Audio generation failed”
+
+A tela de erro diz que o áudio falhou, embora o prompt não peça trilha nem fala. A documentação do Flow diz que essa falha pode acontecer quando o Veo não gera áudio aceitável e recomenda tentar novamente ou testar outro prompt. Uma versão visual mais enxuta pode reduzir variáveis, mas não garante corrigir uma falha interna do áudio.
+
+```text
+Create a 7-second vertical 9:16 photorealistic POV product video using the supplied image as the exact first frame and the product reference as the source of truth.
+
+Show the same black sunglasses: broad angular rectangular frame, thick black rims, dark lenses, black temples, and a small rectangular gold detail beside the hinge. Keep the shape, proportions, color, and finish unchanged. Keep the black case and cleaning cloth on the light-oak table.
+
+Maintain the same two tattooed forearms and two black-gloved hands throughout. The left hand steadies the frame. The right hand unfolds the temples once, then lifts the glasses. No other hands or arms appear.
+
+Begin with a steady view of the folded glasses on the table. The hands open the temples once and lift the glasses smoothly. Hold the glasses front-facing for a moment, then turn them slightly to show the side and gold hinge. Bring the glasses physically closer to the lens for a clear close-up; do not zoom the camera. Keep the close-up steady until the video ends.
+
+Use natural hand movement, soft daylight, and realistic shadows. Preserve the same product in every frame. No sudden cuts, repeated movement, added objects, captions, or invented branding.
+```
+
+Se essa versão também retornar “Audio generation failed”, não interpretar como confirmação de que o prompt visual está errado: o Flow identifica essa mensagem como falha da etapa de áudio e informa que a tentativa será reembolsada. Usar a opção de vídeo silencioso nas configurações do projeto somente se ela estiver disponível nessa interface móvel; não instruir o usuário a procurar uma opção que não aparece no app.
