@@ -44,7 +44,7 @@ Keep the package closed in this opening frame if the video is an unboxing. Keep 
 Preencher todos os campos com detalhes confirmados. Ajustar as ações à embalagem real; não pedir uma tampa, lacre, gaveta ou componente que o produto não tenha.
 
 ```text
-Create a 7-second vertical 9:16 photorealistic first-person POV product video. Use the supplied staged image as the exact opening frame and scene reference. Use the original product photos as the source of truth for the product and packaging.
+Create an 8-second vertical 9:16 photorealistic first-person POV product video. Use the supplied staged image as the exact opening frame and scene reference. Use the original product photos as the source of truth for the product and packaging.
 
 Keep the exact [PRODUCT] unchanged: [CONFIRMED COLOR, MATERIAL, SHAPE, SIZE, PARTS, MARKINGS, AND DISTINCTIVE DETAILS]. Keep the real [PACKAGING TYPE] and its actual opening method. Do not invent, replace, remove, resize, or redesign anything.
 
@@ -53,8 +53,8 @@ Maintain one consistent presenter: exactly two tattooed male forearms and two ha
 0.0–1.5 seconds: Hold a steady POV view of the closed package on the [WOODEN / WHITE] table. Both hands settle naturally into position; the left hand steadies the package and the right hand approaches the real opening.
 1.5–3.5 seconds: The right hand opens the package once using its real [CONFIRMED OPENING METHOD]. The left hand keeps it steady. Move slowly and keep the package’s shape and perspective consistent.
 3.5–5.0 seconds: Reveal the exact product inside. Pause briefly so the viewer can see it. Do not make the product appear before the package is opened.
-5.0–6.3 seconds: Make one slow, continuous camera move closer to the most important confirmed detail, [DETAIL]. The right hand may point to or gently touch that detail once while the left hand continues stabilizing the product. Do not cover the detail.
-6.3–7.0 seconds: Hold a clear close view, then settle without pulling rapidly away. Keep the product recognizable and in focus.
+5.0–6.8 seconds: Make one slow, continuous camera move closer to the most important confirmed detail, [DETAIL]. The right hand may point to or gently touch that detail once while the left hand continues stabilizing the product. Do not cover the detail.
+6.8–8.0 seconds: Hold a clear close view, then settle without pulling rapidly away. Keep the product recognizable and in focus.
 
 Use natural hand speed, believable contact, soft daylight, realistic shadows, and a stable phone-camera perspective. Camera movement is one smooth approach with a slight diagonal angle change; no fast zoom, no zooming in and back out, no side-to-side swaying, no abrupt cut, and no unnecessary rotation. Preserve the product’s exact proportions and packaging throughout. No new objects or visual elements.
 ```
@@ -73,7 +73,7 @@ Keep one consistent pair of tattooed male forearms and hands, both wearing fitte
 0.0–1.5 seconds: Stable POV full view of the product on the table.
 1.5–3.2 seconds: The right hand gently turns or repositions the product once, only if the real product can move that way. The left hand steadies it.
 3.2–5.5 seconds: Slowly move the camera closer to [CONFIRMED FEATURE]. The right hand indicates or touches the feature once without hiding it.
-5.5–7.0 seconds: Hold a natural close view, then make a small smooth angle change to show [SECOND CONFIRMED FEATURE]. Keep the approach slow and do not pull the camera rapidly away.
+5.5–8.0 seconds: Hold a natural close view, then make a small smooth angle change to show [SECOND CONFIRMED FEATURE]. Keep the approach slow and do not pull the camera rapidly away.
 
 Keep movement physically plausible, calm, and continuous. Use soft natural light, realistic texture, contact shadows, stable focus, and believable phone-camera perspective. Maintain the product’s identity in every frame. No unnecessary rotation, fast zooming, zooming in and out, side-to-side swaying, abrupt cuts, or new objects.
 ```
@@ -108,38 +108,38 @@ Keep movement physically plausible, calm, and continuous. Use soft natural light
 
 ### Prompt da imagem inicial
 
-A imagem mostra os óculos parcialmente abertos sobre mesa de madeira clara: uma haste já aberta e a outra dobrada. O estojo e o pano ficam ao lado. A mão esquerda estabiliza a armação; a direita segura a ponta da haste dobrada. Assim o vídeo precisa abrir só uma haste, com movimento visível e controlado. Anexar a imagem de referência do TikTok e, se houver, fotos oficiais do produto.
+O quadro inicial precisa mostrar exatamente a pegada que começa o movimento. Não basta descrever essa posição: ela precisa estar visível na imagem enviada ao Veo. Os óculos ficam apoiados na mesa, uma haste aberta e a outra dobrada. A mão esquerda estabiliza a armação junto à ponte; a direita já segura a ponta da única haste dobrada. Anexe ao Flow esta imagem inicial específica, junto da foto oficial do produto. Não use um quadro em que as mãos estejam apenas ao lado dos óculos ou segurando as lentes.
 
 ```text
-Create a photorealistic vertical 9:16 first-person POV product-video opening frame. Use the attached TikTok reference frame and official product photos as visual references for the exact sunglasses, case, cloth, and visible branding.
+Create a photorealistic vertical 9:16 first-person POV opening frame for an 8-second product video. Use the attached product photo as the exact source of truth for the sunglasses and accessories.
 
-Show the same black men’s sunglasses from the reference: a broad angular rectangular, wayfarer-style silhouette, thick black frame, dark lenses, black temples, and the small rectangular gold accent near the hinge. Preserve the exact frame outline, lens shape, thickness, hinge position, gold accent, temple shape, proportions, and finish shown in the references. Do not add a logo to the frame or invent product specifications.
+Show the same black sunglasses: broad angular rectangular wayfarer-style frame, thick black rims, dark lenses, black temples, and the small rectangular gold accent near the hinge. Preserve the exact frame outline, lens shape, thickness, hinge location, temple length and shape, gold detail, proportions, and finish. Do not add or remove any feature.
 
-Arrange the sunglasses on a clean light-oak tabletop with the front frame clearly visible and angled slightly toward the camera. One temple is already open and rests naturally on the table; the near-side temple remains folded. Place the real black hard case behind them and the black cleaning cloth beside the case. Keep the gold hinge and lenses unobstructed. Use soft daylight and realistic contact shadows.
+Place the sunglasses flat on a light-oak tabletop in soft natural daylight. The front frame faces the camera at a slight diagonal. One temple is fully open and rests flat on the table. The other temple is fully folded inward. Make both hinge states clearly visible and physically plausible. Put the black hard case behind the glasses and the black cleaning cloth beside it.
 
-Show the same pair of tattooed male forearms and matching black-gloved hands. The left hand gently stabilizes the frame beside the bridge. The right thumb and index finger hold the end of the single folded temple. The frame stays flat on the table. Keep exactly two hands and two forearms with subtle wrist accessories. No extra hand or arm.
+Show exactly two tattooed male forearms with fitted black gloves and the same subtle wrist accessories. The left hand is already gently pinning the front frame beside the bridge. The right thumb and index finger are already holding the free end of the single folded temple, positioned to rotate it outward. Do not place either hand on a lens or on the front corners. The glasses remain flat and still. No extra hands, arms, fingers, or people.
 
-Keep packaging and branding faithful to the supplied reference. Do not create readable brand text unless it is clearly visible in the reference. No captions, on-screen text, graphics, extra props, or invented product claims. Natural perspective, realistic scale and materials, crisp focus on the sunglasses, vertical 9:16 composition.
+This is a static starting pose, not an action frame. Keep all parts separated and readable: one temple open, one temple folded, right fingers on the folded temple tip, left fingers stabilizing the bridge area. Natural documentary phone photography, believable scale, accurate contact shadows, crisp focus. No text, captions, graphics, extra props, or invented branding.
 ```
 
 ### Prompt do vídeo — óculos masculino preto, abertura natural de uma haste
 
-A apresentação permanece em uma tomada contínua e com contato físico constante. Para evitar a deformação observada ao abrir duas dobradiças ao mesmo tempo, uma haste começa aberta e só a outra é demonstrada abrindo.
+O vídeo enviado na última tentativa mostra a falha que esta versão corrige: as mãos seguraram os cantos da armação, a haste mudou de posição entre quadros e o close deformou a proporção das lentes. A pose precisa vir já resolvida no quadro inicial. Não reutilizar a imagem anterior se ela não mostrar claramente a mão direita na ponta da haste dobrada e a mão esquerda estabilizando a ponte.
 
 ```text
-Create an 8-second vertical 9:16 photorealistic POV product video. Use the supplied image as the exact opening frame. Keep the same black sunglasses, light wooden table, black case, cleaning cloth, daylight, tattooed forearms, and black gloves.
+Create an 8-second vertical 9:16 photorealistic first-person POV product video. Use the supplied staged image as the exact first frame. Keep the same sunglasses, tabletop, case, cloth, daylight, hands, gloves, tattoos, and wrist accessories.
 
-At the start, one temple is already open and resting on the table. The near-side temple is folded. The left gloved hand stabilizes the front frame beside the bridge. The right thumb and index finger hold the tip of the folded temple.
+The sunglasses start flat on the table. The left hand holds the front frame beside the bridge. The right thumb and index finger hold the tip of the one folded temple. One temple is already open and stays flat on the table.
 
-0.0–0.8 seconds: Hold a steady overhead view so the frame and the hand positions are clear.
-0.8–2.6 seconds: The right thumb and index finger slowly rotate the folded temple outward around its visible hinge until it is fully open. Keep the front frame and the already-open temple flat and stationary on the table. Keep the right fingers touching the temple tip throughout. The temple turns outward parallel to the tabletop.
-2.6–3.2 seconds: Pause with both temples fully open and the glasses still resting on the table. Both hands maintain contact.
-3.2–4.4 seconds: The hands shift to hold the outer edges of the frame, then lift the glasses smoothly. Keep both hands supporting the frame.
-4.4–5.4 seconds: Present the complete front of the glasses, then turn them once to a gentle three-quarter angle that reveals the hinge and side profile.
-5.4–6.6 seconds: Bring the glasses toward the camera in one slow, natural movement. Both hands remain visibly attached to the frame. Keep the complete front shape visible.
-6.6–8.0 seconds: Hold the close presentation steady. Make only a small wrist adjustment to show the lenses and gold hinge clearly.
+0.0–1.0 seconds: Hold the opening pose still. The left hand stays at the bridge and the right fingers stay on the folded temple tip.
+1.0–3.2 seconds: The right fingers slowly rotate only that folded temple outward around its visible hinge until it lies open. The left hand keeps the front frame flat. Show the temple moving continuously from folded to open. Do not lift, twist, bend, or slide the front frame.
+3.2–3.8 seconds: Pause. Both temples are open and remain still. Keep both hands in contact.
+3.8–4.8 seconds: Both hands gently lift the glasses by the outer edges of the front frame. Keep the temples open and fixed. No further hinge movement.
+4.8–5.8 seconds: Hold the glasses front-facing, then make one small, slow wrist turn to a three-quarter view that reveals the side and gold hinge. Keep the full frame visible.
+5.8–6.8 seconds: Move the glasses toward the camera once, slowly, with both hands supporting the frame. This is a physical product move, not a camera zoom. Keep the entire frame inside the image and preserve its proportions.
+6.8–8.0 seconds: Hold the close view steady. Do not rotate, open, close, or reposition any temple.
 
-Use one continuous POV shot, natural hand movement, soft daylight, and realistic shadows. The glasses move only with the hands. The one folded temple opens only when the right fingers rotate it at the hinge. Preserve the exact frame shape, lenses, and temples. No independent movement, no twisting the frame, no sudden opening, and no extra hands or fingers.
+One continuous shot, stable overhead POV, natural hand speed, soft daylight, realistic shadows. The glasses move only when carried by the hands. Keep the same two hands attached to the same arms throughout. Preserve the exact frame and lens proportions in every frame. No extra fingers, no duplicated hands, no autonomous hinge movement, no repeated opening, no sudden motion, no camera zoom, no push-pull, no cuts, and no new objects.
 ```
 
 ### Direção para o vídeo futuro
