@@ -94,8 +94,38 @@ Keep movement physically plausible, calm, and continuous. Use soft natural light
 - A câmera pode variar da vista superior para uma diagonal suave e aproximar uma vez do bolso e do tecido. Manter o close estável antes do fim.
 - Não fazer movimento repetido de um lado para outro, zoom rápido de aproximação/afastamento ou troca repentina de mãos.
 
-## Registro do produto campeão
+## Produto campeão — óculos masculino preto
 
-Informações recebidas: vídeo campeão do TikTok de @luann2212; informado pelo usuário como tendo vendido R$ 3.400 no dia anterior, com ganho de afiliado de R$ 340. Formato escolhido: POV, com música adicionada depois no TikTok.
+### O que foi observado no vídeo de referência
 
-Os links fornecidos não puderam ser lidos nesta sessão, então produto, embalagem, detalhes visuais e ações do vídeo ainda precisam ser confirmados antes de gerar prompts específicos. Não inferir que o produto seja uma bermuda ou qualquer item já salvo no repositório.
+- O vídeo público tem 10 segundos. A legenda visível diz: “todo homem estiloso deveria ter um desse”.
+- Produto observado: óculos escuros pretos, armação espessa e angular, formato retangular amplo tipo wayfarer, lentes escuras e hastes pretas.
+- Há um detalhe dourado retangular na haste, perto da dobradiça.
+- O cenário de referência mostra um estojo preto rígido e um pano preto com marca em dourado. Preservar os nomes e logotipos somente se a imagem original do produto permitir leitura correta; não inventar texto.
+- Público provável, como inferência da legenda e do visual: homens que gostam de moda masculina, streetwear e acessórios pretos de destaque. A imagem deve passar estilo urbano e uso diário, sem cenário luxuoso artificial nem estética feminina.
+- O vídeo fornece referência visual do design, mas o frame observado não confirma material, medidas, proteção UV, polarização ou outros atributos. Não afirmar essas características sem a página ou ficha do produto.
+- Vale usar o frame do vídeo como referência visual para a silhueta e o detalhe dourado. Se estiver disponível, anexar também a foto oficial do anúncio em alta resolução para acertar dobradiça, lentes, embalagem e marca.
+
+### Prompt da imagem inicial
+
+A imagem deve mostrar o conjunto já disposto de modo natural sobre mesa de madeira clara. Os óculos ficam abertos e visíveis, com estojo e pano ao lado. Esse quadro permite que o vídeo comece com uma visão geral e depois mostre o óculos sendo levantado. A imagem de referência do TikTok deve ser anexada ao Flow junto do prompt.
+
+```text
+Create a photorealistic vertical 9:16 first-person POV product-video opening frame. Use the attached TikTok reference frame and official product photos as visual references for the exact sunglasses, case, cloth, and visible branding.
+
+Show the same black men’s sunglasses from the reference: a broad angular rectangular, wayfarer-style silhouette, thick black frame, dark lenses, black temples, and the small rectangular gold accent near the hinge. Preserve the exact frame outline, lens shape, thickness, hinge position, gold accent, temple shape, proportions, and finish shown in the references. Do not add a logo to the frame or invent product specifications.
+
+Arrange the sunglasses open and resting naturally on a clean light-oak tabletop, front frame clearly visible and angled slightly toward the camera. Place the real black hard case behind them and the black branded cleaning cloth beside the case, matching the reference. Keep the glasses as the clear focal point; do not let the case, cloth, hands, or shadows cover the gold hinge detail or lenses. Use a simple bright room with soft daylight and realistic contact shadows. Make it feel like a real phone-camera product shot, not a luxury campaign or a 3D render.
+
+Show only the same pair of tattooed male forearms and black-gloved hands at the lower edges of the composition, resting naturally beside the product and not holding it yet. Keep exactly two hands and two forearms, both gloves identical, with subtle wrist accessories. No bare hand, extra hand, duplicated arm, extra fingers, reflections that resemble extra hands, or changes in glove appearance.
+
+Keep packaging and branding faithful to the supplied reference. Do not create readable brand text unless it is clearly visible in the reference. No captions, on-screen text, graphics, extra props, or invented product claims. Natural perspective, realistic scale and materials, crisp focus on the sunglasses, vertical 9:16 composition.
+```
+
+### Direção para o vídeo futuro
+
+- A imagem acima serve como primeiro quadro e referência de identidade; a foto oficial serve para confirmar os detalhes do produto.
+- O close pedido é óptico, criado ao trazer o óculos fisicamente mais perto da lente, e não por zoom digital da câmera.
+- Variar a apresentação com uma vista geral sobre a mesa, um ângulo frontal/diagonal do produto na mão e um close estável da armação e da dobradiça dourada. Manter a câmera quase fixa no close.
+- A mão que não segura o óculos estabiliza o estojo ou permanece fora do enquadramento; não deve aparecer uma terceira mão. A mesma mão segura a armação com cuidado pelas hastes, sem cobrir as lentes nem a dobradiça.
+- Usar movimentos diferentes uma vez cada: levantar o produto, girar suavemente para revelar o lado, trazer o óculos perto da lente para o close e segurar firme. Não repetir aproximação e afastamento.
