@@ -139,11 +139,11 @@ Use the supplied image as the exact first frame. In one continuous overhead POV 
 ### Direção para o vídeo futuro
 
 - Manter a duração em 8 segundos, vertical 9:16.
-- Para óculos, começar com uma haste aberta e uma dobrada; demonstrar apenas a abertura da haste dobrada. A mão oposta estabiliza a armação.
-- Manter contato físico com o produto desde a abertura até o fim. Não deixar o objeto sozinho em cortes ou closes.
-- Mostrar a abertura com a haste girando para fora no plano da mesa. Só depois levantar e apresentar o produto.
-- O close pode ser feito aproximando o produto uma vez, lentamente, com as mãos ainda apoiando a armação. Manter a peça reconhecível e a forma completa visível.
-- Não adicionar movimentos complexos de duas dobradiças ao mesmo tempo, cortes de câmera ou ações paralelas quando o teste já mostrou deformação.
+- Separar montagem e movimento: a imagem de abertura determina o produto, cenário, mãos e pegada; o prompt de vídeo descreve principalmente o movimento.
+- Para óculos, validar primeiro a abertura de uma haste com a armação apoiada na mesa e a câmera fixa. Usar uma imagem inicial que mostre a mão já segurando a ponta da haste dobrada.
+- Não pedir levantar, girar e aproximar os óculos no mesmo teste de abertura. Depois que a abertura sair consistente, fazer outro teste para a apresentação e o close.
+- Se a imagem inicial e a ação pedida não mostrarem a mesma posição das mãos e das hastes, corrigir a imagem antes de gerar o vídeo.
+- Tratar controles negativos como apoio, não como garantia. Priorizar pose inicial clara, uma ação principal e câmera fixa.
 
 ### Versão de repetição após “Audio generation failed”
 
