@@ -108,48 +108,48 @@ Keep movement physically plausible, calm, and continuous. Use soft natural light
 
 ### Prompt da imagem inicial
 
-A imagem deve mostrar o conjunto já disposto de modo natural sobre mesa de madeira clara. Os óculos ficam abertos e visíveis, com estojo e pano ao lado. Esse quadro permite que o vídeo comece com uma visão geral e depois mostre o óculos sendo levantado. A imagem de referência do TikTok deve ser anexada ao Flow junto do prompt.
+A imagem mostra os óculos parcialmente abertos sobre mesa de madeira clara: uma haste já aberta e a outra dobrada. O estojo e o pano ficam ao lado. A mão esquerda estabiliza a armação; a direita segura a ponta da haste dobrada. Assim o vídeo precisa abrir só uma haste, com movimento visível e controlado. Anexar a imagem de referência do TikTok e, se houver, fotos oficiais do produto.
 
 ```text
 Create a photorealistic vertical 9:16 first-person POV product-video opening frame. Use the attached TikTok reference frame and official product photos as visual references for the exact sunglasses, case, cloth, and visible branding.
 
 Show the same black men’s sunglasses from the reference: a broad angular rectangular, wayfarer-style silhouette, thick black frame, dark lenses, black temples, and the small rectangular gold accent near the hinge. Preserve the exact frame outline, lens shape, thickness, hinge position, gold accent, temple shape, proportions, and finish shown in the references. Do not add a logo to the frame or invent product specifications.
 
-Arrange the sunglasses folded naturally on a clean light-oak tabletop, with the front frame clearly visible and angled slightly toward the camera. This gives the video a believable first action: unfolding the temples once before lifting the glasses. Place the real black hard case behind them and the black branded cleaning cloth beside the case, matching the reference. Keep the glasses as the clear focal point; do not let the case, cloth, hands, or shadows cover the gold hinge detail or lenses. Use a simple bright room with soft daylight and realistic contact shadows. Make it feel like a real phone-camera product shot, not a luxury campaign or a 3D render.
+Arrange the sunglasses on a clean light-oak tabletop with the front frame clearly visible and angled slightly toward the camera. One temple is already open and rests naturally on the table; the near-side temple remains folded. Place the real black hard case behind them and the black cleaning cloth beside the case. Keep the gold hinge and lenses unobstructed. Use soft daylight and realistic contact shadows.
 
-Show the same pair of tattooed male forearms and matching black-gloved hands. The left thumb and index finger are already gently holding the end of the left folded temple; the right thumb and index finger are already gently holding the end of the right folded temple. The front frame stays flat on the table. This is the exact starting hand position for the video’s opening action. Keep exactly two hands and two forearms, with subtle wrist accessories. No bare hand, extra hand, duplicated arm, extra fingers, or reflections that resemble extra hands.
+Show the same pair of tattooed male forearms and matching black-gloved hands. The left hand gently stabilizes the frame beside the bridge. The right thumb and index finger hold the end of the single folded temple. The frame stays flat on the table. Keep exactly two hands and two forearms with subtle wrist accessories. No extra hand or arm.
 
 Keep packaging and branding faithful to the supplied reference. Do not create readable brand text unless it is clearly visible in the reference. No captions, on-screen text, graphics, extra props, or invented product claims. Natural perspective, realistic scale and materials, crisp focus on the sunglasses, vertical 9:16 composition.
 ```
 
-### Prompt do vídeo — óculos masculino preto, apresentação POV natural
+### Prompt do vídeo — óculos masculino preto, abertura natural de uma haste
 
-A nova direção mantém contato físico com o produto durante toda a tomada. Sem cortes, sem soltar os óculos antes do close e sem movimento do produto por conta própria. As hastes abrem enquanto a armação está apoiada; depois as mãos levantam e apresentam os óculos.
+A apresentação permanece em uma tomada contínua e com contato físico constante. Para evitar a deformação observada ao abrir duas dobradiças ao mesmo tempo, uma haste começa aberta e só a outra é demonstrada abrindo.
 
 ```text
-Create an 8-second vertical 9:16 photorealistic first-person POV product video. Use the supplied image as the exact opening frame and preserve the sunglasses from the product reference.
+Create an 8-second vertical 9:16 photorealistic POV product video. Use the supplied image as the exact opening frame. Keep the same black sunglasses, light wooden table, black case, cleaning cloth, daylight, tattooed forearms, and black gloves.
 
-The same black sunglasses remain in the presenter’s hands or in direct contact with the table throughout the entire shot. Keep their broad rectangular frame, dark lenses, black temples, and small gold hinge details unchanged. Keep the same light wooden table, black case, cleaning cloth, daylight, tattooed forearms, and black gloves.
+At the start, one temple is already open and resting on the table. The near-side temple is folded. The left gloved hand stabilizes the front frame beside the bridge. The right thumb and index finger hold the tip of the folded temple.
 
-0.0–0.8 seconds: Hold a steady overhead view. The sunglasses lie folded and flat on the table. Each gloved hand is already holding the tip of one folded temple.
-0.8–2.8 seconds: Open the sunglasses naturally while the front frame stays flat on the table. Each hand gently rotates the temple it is holding outward around its visible hinge, parallel to the tabletop. Keep each glove in contact with its temple until both arms are fully open. The frame does not lift.
-2.8–3.6 seconds: The hands move from the temple tips to a natural holding position at the outer frame and hinges. Keep the glasses supported at all times.
-3.6–4.8 seconds: Lift the open glasses smoothly from the table and hold the complete front frame steady toward the viewer. Both hands remain visibly connected to the frame.
-4.8–5.6 seconds: Turn the glasses once to a gentle three-quarter angle to show the side profile and gold hinge detail. Keep the movement slow and controlled.
-5.6–6.8 seconds: Bring the glasses toward the camera in one slow, natural movement while both hands continue holding them. Keep the full frame visible and in focus; do not let the glasses change shape.
-6.8–8.0 seconds: Hold the close presentation still. Make only a small wrist adjustment to catch the lens and gold hinge in the light. The glasses remain supported by the same hands.
+0.0–0.8 seconds: Hold a steady overhead view so the frame and the hand positions are clear.
+0.8–2.6 seconds: The right thumb and index finger slowly rotate the folded temple outward around its visible hinge until it is fully open. Keep the front frame and the already-open temple flat and stationary on the table. Keep the right fingers touching the temple tip throughout. The temple turns outward parallel to the tabletop.
+2.6–3.2 seconds: Pause with both temples fully open and the glasses still resting on the table. Both hands maintain contact.
+3.2–4.4 seconds: The hands shift to hold the outer edges of the frame, then lift the glasses smoothly. Keep both hands supporting the frame.
+4.4–5.4 seconds: Present the complete front of the glasses, then turn them once to a gentle three-quarter angle that reveals the hinge and side profile.
+5.4–6.6 seconds: Bring the glasses toward the camera in one slow, natural movement. Both hands remain visibly attached to the frame. Keep the complete front shape visible.
+6.6–8.0 seconds: Hold the close presentation steady. Make only a small wrist adjustment to show the lenses and gold hinge clearly.
 
-Use one continuous POV shot with a steady camera and soft daylight. Show the real hand action clearly: the temples rotate only when the gloved fingers turn them at the hinges, and the glasses move only when the hands move them. Keep the pair recognizable and mostly fully framed during the close presentation. No cuts, no hands leaving the product, no independent product movement, no self-opening temples, no bent or duplicated arms, no warped lenses, no extra hands or fingers, and no sudden camera zoom.
+Use one continuous POV shot, natural hand movement, soft daylight, and realistic shadows. The glasses move only with the hands. The one folded temple opens only when the right fingers rotate it at the hinge. Preserve the exact frame shape, lenses, and temples. No independent movement, no twisting the frame, no sudden opening, and no extra hands or fingers.
 ```
 
 ### Direção para o vídeo futuro
 
-- A imagem acima serve como primeiro quadro e referência de identidade; as mãos já começam segurando as pontas das hastes dobradas. A foto oficial serve para confirmar os detalhes do produto.
-- A duração atual dos vídeos para Veo 3 é 8 segundos. O close deve ser um plano macro separado por corte limpo, com o produto parado na mesa e sem mãos no quadro. Não trazer os óculos até a lente nem usar zoom digital.
-- Variar a apresentação com uma vista geral sobre a mesa, um ângulo frontal/diagonal do produto na mão e um close estável da armação e da dobradiça dourada. Manter a câmera quase fixa no close.
-- A mão que não segura o óculos estabiliza o estojo ou permanece fora do enquadramento; não deve aparecer uma terceira mão. A mesma mão segura a armação com cuidado pelas hastes, sem cobrir as lentes nem a dobradiça.
-- Usar movimentos diferentes uma vez cada: levantar o produto, girar suavemente para revelar o lado, trazer o óculos perto da lente para o close e segurar firme. Não repetir aproximação e afastamento.
-
+- Manter a duração em 8 segundos, vertical 9:16.
+- Para óculos, começar com uma haste aberta e uma dobrada; demonstrar apenas a abertura da haste dobrada. A mão oposta estabiliza a armação.
+- Manter contato físico com o produto desde a abertura até o fim. Não deixar o objeto sozinho em cortes ou closes.
+- Mostrar a abertura com a haste girando para fora no plano da mesa. Só depois levantar e apresentar o produto.
+- O close pode ser feito aproximando o produto uma vez, lentamente, com as mãos ainda apoiando a armação. Manter a peça reconhecível e a forma completa visível.
+- Não adicionar movimentos complexos de duas dobradiças ao mesmo tempo, cortes de câmera ou ações paralelas quando o teste já mostrou deformação.
 
 ### Versão de repetição após “Audio generation failed”
 
