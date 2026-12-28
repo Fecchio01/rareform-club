@@ -5,7 +5,7 @@ Este arquivo cobre somente vídeos POV, unboxing e apresentação direta de prod
 ## Direção do projeto
 
 - Entregar primeiro o prompt da imagem de abertura; depois o prompt de vídeo para Veo 3.1 Lite.
-- Padrão de vídeo: 7 segundos, vertical 9:16.
+- Padrão atual de vídeo para Veo 3: 8 segundos, vertical 9:16.
 - POV realista: câmera na altura natural dos olhos de quem está apresentando ou câmera superior de bancada, conforme o produto. A cena deve parecer filmada por uma pessoa, com pequenas variações naturais de mão e perspectiva, sem aparência de comercial 3D.
 - Cenário por formato: mesa de madeira ou mesa branca para acessórios, caixas e unboxing; tapete neutro para bermudas e peças que serão exibidas deitadas. Para camisa em cabide, usar ambiente claro.
 - O produto precisa corresponder à foto de referência. Preservar cor, material, tamanho relativo, formato, costuras, embalagem, componentes, logotipos e marcas visíveis. Não inventar especificações nem detalhes.
@@ -122,32 +122,28 @@ Show only the same pair of tattooed male forearms and black-gloved hands at the 
 Keep packaging and branding faithful to the supplied reference. Do not create readable brand text unless it is clearly visible in the reference. No captions, on-screen text, graphics, extra props, or invented product claims. Natural perspective, realistic scale and materials, crisp focus on the sunglasses, vertical 9:16 composition.
 ```
 
-### Prompt do vídeo — óculos masculino preto, revisão de abertura e macro
-
-O teste mostrou que levantar o produto e abrir as hastes na mesma ação faz a abertura parecer espontânea. Manter os óculos apoiados na mesa durante a abertura. O close deve vir de um corte para um enquadramento macro próprio, com o produto parado e sem mãos no quadro; não aproximar o óculos da câmera.
+### Prompt do vídeo — óculos masculino preto, 8 segundos
 
 ```text
-Create a 7-second vertical 9:16 photorealistic POV product video. Use the supplied generated image as the exact first frame. Use the original product photo and champion-video frame as the exact product references.
+Create an 8-second vertical 9:16 photorealistic POV product video. Use the supplied image as the exact opening frame and the product reference as the exact sunglasses design.
 
-The product is the same black sunglasses with a broad angular rectangular frame, thick black rims, dark lenses, black temples, and small rectangular gold details beside the hinges. Keep the exact shape, proportions, color, finish, lenses, and hinge details. The sunglasses begin fully folded and resting on the light-oak table. Keep the black hard case and cleaning cloth in their original positions.
+Keep the same black sunglasses with thick angular rectangular frames, dark lenses, black temples, and small gold hinge details. Keep the case and cleaning cloth on the light wooden table. The glasses start fully folded and lie flat on the table.
 
-Opening action — keep the glasses resting on the table:
-0.0–0.8 seconds: Hold a steady overhead three-quarter view of the fully folded sunglasses. Both temples are visibly folded against the front frame.
-0.8–2.8 seconds: Two black-gloved hands enter clearly. Each hand pinches the end of one folded temple. Keep the front frame resting on the table. Slowly rotate both temples outward around their visible hinges until both are fully open. Show the hands physically performing this hinge movement from start to finish. The frame does not lift, jump, or change shape.
-2.8–3.6 seconds: Hold the fully opened sunglasses still on the table for a clear view. Release the temples, then move both hands out of frame. Do not lift the glasses.
+0.0–1.0 seconds: Show a steady overhead view. Both temples are clearly folded against the frame. Two tattooed forearms with black gloves wait beside the glasses.
+1.0–3.5 seconds: Keep the front frame resting on the table. The left gloved hand holds the bridge still. The right gloved thumb and index finger grip the end of the near temple and rotate it outward around its hinge until it is fully open. Pause. Then the same right hand grips the far temple and rotates it outward around its hinge until it is fully open. Show both deliberate hand movements clearly; the temples must not open by themselves and the glasses must not be lifted during this action.
+3.5–4.2 seconds: Hold on the fully opened glasses resting on the table. Both hands release and leave the frame.
+4.2 seconds: Cut cleanly to a separate macro camera angle. The glasses remain stationary on the table; no hands are visible.
+4.2–6.1 seconds: Tight front three-quarter close-up of the frame, bridge, and lens edge. The glasses fill most of the frame. Hold this detail shot steadily.
+6.1 seconds: Cut cleanly to a second macro angle from the side.
+6.1–8.0 seconds: Tight close-up of the gold hinge detail and black temple. Keep the glasses still and the detail sharply in focus. No hands appear.
 
-Close-up sequence — no hands in frame:
-3.6 seconds: Make one clean match cut to a dedicated close-up angle of the same fully opened sunglasses, still resting in the same place on the table.
-3.6–5.2 seconds: Hold a tight front three-quarter macro composition. The sunglasses fill most of the frame. Clearly show the lens edge, thick frame finish, and bridge. The glasses and table stay still; no hands are visible.
-5.2–7.0 seconds: Make one clean cut to a tight side macro angle on the hinge and gold accent. Keep the glasses still and the detail sharp. Hold this second close-up long enough to inspect the hinge and temple.
-
-Keep the same room, table, light direction, product, and frame details through both close-up angles. Use natural soft daylight and realistic shadows. The close-ups are distinct macro camera framings, not the product being moved toward the lens and not a digital zoom. No extra hands, extra fingers, duplicated arms, self-opening temples, product movement during the close-ups, camera push-in, zooming in and out, side-to-side swaying, sudden product changes, added objects, captions, or invented branding.
+Keep the product, table, and soft daylight consistent. These are two dedicated close-up shots with the glasses stationary, not a hand holding the whole product closer to the lens and not a digital zoom. No extra hands or arms, no self-opening temples, no frame distortion, no movement during either close-up, and no captions or new objects.
 ```
 
 ### Direção para o vídeo futuro
 
 - A imagem acima serve como primeiro quadro e referência de identidade; a foto oficial serve para confirmar os detalhes do produto.
-- O close deve ser um plano macro separado por corte limpo, com o produto parado na mesa e sem mãos no quadro. Não trazer os óculos até a lente nem usar zoom digital.
+- A duração atual dos vídeos para Veo 3 é 8 segundos. O close deve ser um plano macro separado por corte limpo, com o produto parado na mesa e sem mãos no quadro. Não trazer os óculos até a lente nem usar zoom digital.
 - Variar a apresentação com uma vista geral sobre a mesa, um ângulo frontal/diagonal do produto na mão e um close estável da armação e da dobradiça dourada. Manter a câmera quase fixa no close.
 - A mão que não segura o óculos estabiliza o estojo ou permanece fora do enquadramento; não deve aparecer uma terceira mão. A mesma mão segura a armação com cuidado pelas hastes, sem cobrir as lentes nem a dobradiça.
 - Usar movimentos diferentes uma vez cada: levantar o produto, girar suavemente para revelar o lado, trazer o óculos perto da lente para o close e segurar firme. Não repetir aproximação e afastamento.
