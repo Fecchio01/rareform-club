@@ -64,7 +64,7 @@ Use natural hand speed, believable contact, soft daylight, realistic shadows, an
 Usar quando o vídeo campeão mostra o produto diretamente, ou quando a embalagem não é importante. Não acrescentar ações de unboxing.
 
 ```text
-Create a 7-second vertical 9:16 photorealistic first-person POV product video. Use the supplied staged image as the opening frame and the original product photo as the exact product reference.
+Create an 8-second vertical 9:16 photorealistic first-person POV product video. Use the supplied staged image as the opening frame and the original product photo as the exact product reference.
 
 Show the exact [PRODUCT] on a [WOODEN / WHITE] table. Preserve its real [COLOR, MATERIAL, SHAPE, SIZE, COMPONENTS, MARKINGS, AND DETAILS]. Do not alter proportions, add parts, or invent product claims.
 
@@ -156,7 +156,7 @@ One continuous shot, stable overhead POV, natural hand speed, soft daylight, rea
 A tela de erro diz que o áudio falhou, embora o prompt não peça trilha nem fala. A documentação do Flow diz que essa falha pode acontecer quando o Veo não gera áudio aceitável e recomenda tentar novamente ou testar outro prompt. Uma versão visual mais enxuta pode reduzir variáveis, mas não garante corrigir uma falha interna do áudio.
 
 ```text
-Create a 7-second vertical 9:16 photorealistic POV product video using the supplied image as the exact first frame and the product reference as the source of truth.
+Create an 8-second vertical 9:16 photorealistic POV product video using the supplied image as the exact first frame and the product reference as the source of truth.
 
 Show the same black sunglasses: broad angular rectangular frame, thick black rims, dark lenses, black temples, and a small rectangular gold detail beside the hinge. Keep the shape, proportions, color, and finish unchanged. Keep the black case and cleaning cloth on the light-oak table.
 
