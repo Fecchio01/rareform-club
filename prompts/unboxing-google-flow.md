@@ -219,3 +219,14 @@ Foram feitas três gerações no Veo 3.1 Lite, todas com 8 s, 9:16 e 720p, usand
 - Nas amostras revisadas não apareceu mão extra nem deformação óbvia da armação. O movimento atende ao pedido de começar com o produto na mão e aproximá-lo, mas a rotação final é maior do que a instrução; próximo teste deve pedir um ângulo intermediário curto (cerca de 20°), sem chegar ao perfil lateral completo.
 - O MP4 baixado tem 8 s, 720×1280, com uma faixa AAC de áudio. A faixa existe apesar da instrução para não gerar áudio; o conteúdo audível não foi verificado, portanto não rotular este arquivo como silencioso.
 - Status: aprovado como primeiro teste de apresentação próxima; registrar a rotação excessiva e o áudio como limitações antes de usar como versão final de publicação.
+
+
+## Geração real no Flow — segunda apresentação próxima (29/12/2026)
+
+- Veo 3.1 Lite, 8 s, vertical 9:16, 720p. O quadro inicial mostra os óculos de frente, já nas duas mãos com luvas pretas.
+- De 0 a 4 s, as mãos levam a armação para a lente num movimento contínuo. O close fica maior, mas mantém os óculos inteiros no quadro e legíveis.
+- Entre 4 e 6 s, o apresentador vira a armação progressivamente. Aos 6–7 s, os óculos chegam a um perfil lateral quase completo. A armação não exibe deformação óbvia nas amostras, e não aparece uma mão adicional; porém, a rotação é maior do que a variação discreta solicitada.
+- Status: reprovado como versão final. O close frontal funciona; o giro lateral forte no fim perde a apresentação frontal do produto e desobedece o limite de rotação.
+- Próxima correção de prompt: eliminar qualquer instrução de “side profile”, “show the side” ou “angle change”. Manter as duas mãos segurando a armação pelos cantos inferiores e aproximando-a da lente. No close, manter a armação frontal e nivelada; permitir apenas uma inclinação mínima da peça (no máximo 5°), sem mudança para perfil. Terminar sustentando esse close frontal estável. O close deve vir do deslocamento físico das mãos com os óculos, não de zoom da câmera.
+- Limite operacional: o Flow exibiu aviso de créditos esgotados após esta geração; não foi possível fazer outro ciclo de correção nesta conta.
+- O arquivo MP4 contém faixa AAC; não foi feita validação perceptiva do áudio.
