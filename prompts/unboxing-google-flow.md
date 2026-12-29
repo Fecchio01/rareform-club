@@ -184,3 +184,24 @@ Se essa versão também retornar “Audio generation failed”, não interpretar
 ### Portão de aprovação antes de entregar
 
 Revisar o clipe inteiro e amostras de quadros ao longo dos oito segundos. Reprovar se ocorrer qualquer um destes sinais: armação ou haste mudando de formato, dobradiça piscando/trocando de posição, mão/dedo extra, contato impossível, óculos levitando, movimento de rosqueamento, câmera dando salto, ou uma ação diferente da imagem e do prompt. Um clipe tecnicamente gerado não conta como aprovado. Não prometer ausência absoluta de defeitos: o Flow é probabilístico; apresentar somente um candidato que passe a revisão visual e registrar claramente qualquer limitação.
+
+
+## Testes reais de Image-to-Video no Flow — 29/12/2026
+
+Foram feitas três gerações no Veo 3.1 Lite, todas com 8 s, 9:16 e 720p, usando a mesma imagem-base (óculos deitados na mesa; duas mãos com luvas pretas repousando próximas). O ajuste do projeto para retornar vídeos sem áudio foi ativado.
+
+### Resultados observados
+
+1. **Levantar pela ponte + close**: as mãos ergueram a peça; na vista lateral uma haste mudou de posição sem uma abertura claramente executada. Reprovado.
+2. **Apontar ao lado da dobradiça + câmera em arco**: o modelo fez as mãos pegarem a armação mesmo com instrução contrária; ao mudar a vista, houve sobreposição/ghosting e a haste ficou em posição incoerente. Reprovado.
+3. **Câmera aproxima, mãos instruídas a ficar paradas**: o modelo ainda fez as duas mãos pegarem e levantarem os óculos. O close frontal das lentes e da dobradiça ficou legível e não apareceu mão extra, porém não houve variação lateral de ângulo e a ação contrariou o prompt. Não aprovar como entrega final quando a exigência for mãos paradas e ângulos variados.
+
+### O que isso indica para o próximo teste
+
+- Nesta imagem-base, as mãos visíveis perto da armação parecem induzir o Veo a iniciar a demonstração levantando os óculos, mesmo quando o prompt diz para deixá-las imóveis. Tratar isso como hipótese observada, não como causa comprovada.
+- O prompt sozinho não controlou a ação das mãos. Corrigir primeiro a imagem-base: mãos mais afastadas da armação, fora da área imediata do produto, ou gerar um quadro sem mãos e introduzir uma única ação em separado.
+- Não descrever o movimento como “push-in”/aproximação de câmera se a prioridade for evitar que o modelo interprete isso como pegar a peça. Testar uma única mudança por render.
+- O close frontal do terceiro teste foi o trecho mais limpo. Para fazer um ângulo lateral, testar outra geração dedicada a uma pequena rotação da câmera ao redor do produto apoiado; não misturar com pegar ou abrir os óculos.
+- A opção de vídeo sem áudio ficou ativada. A biblioteca do Flow marcou “Nenhum áudio gerado” no segundo clipe; o download desse clipe e do terceiro retornou metadado de faixa de áudio. Isso é uma inconsistência entre a interface e o arquivo; não declarar que o arquivo é silencioso sem conferir o áudio real.
+- Três renders foram consumidos no novo perfil. Revalidar o saldo antes de continuar.
+
