@@ -162,3 +162,25 @@ Use natural hand movement, soft daylight, and realistic shadows. Preserve the sa
 ```
 
 Se essa versão também retornar “Audio generation failed”, não interpretar como confirmação de que o prompt visual está errado: o Flow identifica essa mensagem como falha da etapa de áudio e informa que a tentativa será reembolsada. Usar a opção de vídeo silencioso nas configurações do projeto somente se ela estiver disponível nessa interface móvel; não instruir o usuário a procurar uma opção que não aparece no app.
+
+
+## Controle de qualidade — teste POV de óculos no Flow (29/12/2026)
+
+### Evidências do teste
+
+- A imagem inicial usada no Flow já mostrava os dedos encostados na dobradiça e uma haste dobrada. Isso induz uma pegada que parece torcer ou rosquear os óculos quando o Veo inventa movimento entre quadros.
+- O prompt que pedia abrir a haste terminou com os óculos sendo erguidos e a geometria da haste/armação alterada. Rejeitar esse resultado.
+- Reduzir a ação para pequenos ajustes de dedos ainda fez as mãos passearem pela dobradiça, sem produzir uma demonstração clara. Rejeitar.
+- Um prompt de movimento zero preservou a forma geral do produto, mas produziu um clipe quase estático e não entregou os closes nem a variação de ângulo. Não aprovar como vídeo de produto final.
+
+### Regra atual para óculos no Veo 3.1 Lite
+
+- A imagem de entrada determina se o vídeo começa em uma pose segura. Não usar uma imagem em que uma mão pinça a dobradiça, uma haste fica meio dobrada ou os óculos já parecem estar sendo torcidos.
+- Antes de gerar o vídeo, criar uma imagem com a armação apoiada plana e estável, as duas hastes na posição final pretendida e as mãos ao lado do produto, sem agarrar dobradiças. A pose da imagem precisa ser visualmente clara e coerente.
+- Não pedir abertura de haste, levantamento, rotação do produto e close no mesmo clipe. Para o modelo Lite, a articulação das hastes é uma fonte observada de deformação. Só testar abertura em separado se houver uma imagem inicial que mostre com precisão o estado de cada haste e o ponto de contato da mão.
+- Evitar frases como “ajusta os dedos” ou “toca a dobradiça”: mesmo com a instrução de não torcer, o modelo movimentou os dedos sobre essa área.
+- Buscar variedade por tomadas independentes e cortes explícitos no storyboard, em vez de empilhar rotações complexas numa única animação. Se o Flow não mantiver o produto fiel, reprovar a saída.
+
+### Portão de aprovação antes de entregar
+
+Revisar o clipe inteiro e amostras de quadros ao longo dos oito segundos. Reprovar se ocorrer qualquer um destes sinais: armação ou haste mudando de formato, dobradiça piscando/trocando de posição, mão/dedo extra, contato impossível, óculos levitando, movimento de rosqueamento, câmera dando salto, ou uma ação diferente da imagem e do prompt. Um clipe tecnicamente gerado não conta como aprovado. Não prometer ausência absoluta de defeitos: o Flow é probabilístico; apresentar somente um candidato que passe a revisão visual e registrar claramente qualquer limitação.
