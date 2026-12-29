@@ -209,3 +209,13 @@ Foram feitas três gerações no Veo 3.1 Lite, todas com 8 s, 9:16 e 720p, usand
 - A opção de vídeo sem áudio ficou ativada. A biblioteca do Flow marcou “Nenhum áudio gerado” no segundo clipe; o download desse clipe e do terceiro retornou metadado de faixa de áudio. Isso é uma inconsistência entre a interface e o arquivo; não declarar que o arquivo é silencioso sem conferir o áudio real.
 - Três renders foram consumidos no novo perfil. Revalidar o saldo antes de continuar.
 
+
+
+## Geração real no Flow — apresentação próxima dos óculos (29/12/2026)
+
+- Criado em projeto novo, com os padrões de vídeo confirmados como Veo 3.1 Lite, 9:16 e uma saída. O Flow confirmou o custo de 10 créditos e a geração foi aprovada somente para esse render.
+- Imagem inicial gerada no Flow: óculos já nas mãos, duas luvas pretas visíveis, armação de frente e acessórios sobre mesa clara.
+- Revisão visual em quadros de 0 a 7 s: as mãos carregam a peça para a lente entre cerca de 2 e 4 s; a câmera não precisa fazer zoom. O close frontal fica nítido. Depois, o produto vira para um ângulo lateral mais forte do que os ~10° pedidos, mostrando haste e detalhe dourado até o fim.
+- Nas amostras revisadas não apareceu mão extra nem deformação óbvia da armação. O movimento atende ao pedido de começar com o produto na mão e aproximá-lo, mas a rotação final é maior do que a instrução; próximo teste deve pedir um ângulo intermediário curto (cerca de 20°), sem chegar ao perfil lateral completo.
+- O MP4 baixado tem 8 s, 720×1280, com uma faixa AAC de áudio. A faixa existe apesar da instrução para não gerar áudio; o conteúdo audível não foi verificado, portanto não rotular este arquivo como silencioso.
+- Status: aprovado como primeiro teste de apresentação próxima; registrar a rotação excessiva e o áudio como limitações antes de usar como versão final de publicação.
