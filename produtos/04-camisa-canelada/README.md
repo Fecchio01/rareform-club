@@ -18,5 +18,6 @@ Vídeos antigos relacionados (os MP4 permanecem na pasta Rareform Club):
 Vídeos aprovados salvos nesta pasta:
 - `video-camisa-canelada-6-preta.mp4`
 - `video-camisa-canelada-7-branca.mp4`
+- `video-camisa-canelada-8-verde.mp4` (kit com 3: https://www.tiktok.com/view/product/1733128215327507509)
 
 As fotos originais foram copiadas sem alteração. O manifesto na pasta `produtos` registra o arquivo e o caminho de origem.

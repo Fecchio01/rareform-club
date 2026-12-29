@@ -8,3 +8,4 @@
 - Edição: fotos em sequência aleatória, repetição espaçada para completar a duração, cerca de 0,3 s de exibição limpa por foto, dissolves de 0,5 s e zoom discreto contínuo.
 
 A primeira foto já mostrava a polo de referência e foi mantida como look original. As demais seis foram editadas para vestir a mesma polo branca.
+- `video-2-polo-canelada-italiana-2026-12-29.mp4` (produto: https://www.tiktok.com/view/product/1737313269927544656)
