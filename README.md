@@ -27,6 +27,7 @@ A captura de tela serve como referência do perfil e do conteúdo atual. Ela nã
 - `publicados/` — um registro por conteúdo publicado; incluir data, link e resultados quando disponíveis.
 - `experimentos/` — planos de teste e comparação entre formatos.
 - `prompts/` — prompts de trabalho para desenvolver os formatos da conta.
+- `.claude/skills/produtos-com-anuncio/` — função do Claude Code que procura produtos com anúncio no TikTok, por público (masculino, feminino, infantil ou unissex). É só pedir: “procura 3 produtos masculinos com anúncio”.
 - `templates/registro-de-conteudo.md` — modelo para manter os registros consistentes.
 
 Use o repositório para guardar ideias, textos, roteiros, links e dados de publicação. A vitrine e os produtos prioritários do TikTok Shop serão adicionados quando forem escolhidos.
